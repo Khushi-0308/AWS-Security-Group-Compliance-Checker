@@ -1,0 +1,21 @@
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/.terraform.lock.hcl
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# AWS Credentials
+*.pem
+*.key
+terraform-user_accessKeys.csv
+
+# OS files
+.DS_Store
+Thumbs.db
